@@ -1,0 +1,6 @@
+{
+  "name": "SmartOPD AI — Hospital OPD Operations & Waiting Time Intelligence",
+  "description": "AI-enabled Outpatient Department (OPD) management, waiting-time bottleneck analytics, queue wait estimation, and grounded hospital operations assistant for Aarogya Multispeciality Hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
